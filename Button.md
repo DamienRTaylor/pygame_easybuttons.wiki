@@ -1,5 +1,4 @@
 # Button
->various different types of buttons all of them are children of the first Button class
 
 ## _class_ Button(text, text_anchor_x, text_anchor_y, active_bg, inactive_bg, x_pos, y_pos)
 >Base button class not called on its own but can be used as a base for any custom button classes you wish to make.All button classes have the following functions and properties
