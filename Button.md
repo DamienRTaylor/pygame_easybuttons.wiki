@@ -3,28 +3,38 @@
 >Base button class not called on its own but can be used as a base for any custom button classes you wish to make.All button classes have the following functions and properties
 
 ## init args
- **text :**  pygame.Surface - _The rendered text the button will display_ 
+###text
+pygame.Surface - _The rendered text the button will display_ 
  
- **text_anchor_x :** int - _Use one of the Anchor constants, the part of the button the text is displayed from in the x axis_
+### text_anchor_x
+int - _Use one of the Anchor constants, the part of the button the text is displayed from in the x axis_
 
- **text_anchor_y :** int - _Use one of the Anchor constants, the part of the button the text is displayed from in the y axis_
+### text_anchor_y 
+int - _Use one of the Anchor constants, the part of the button the text is displayed from in the y axis_
 
- **active_bg :** pygame.Surface - _Image to be shown when the button is pressed down. Obviously it should be the same size as inactive_bg_
+### active_bg
+pygame.Surface - _Image to be shown when the button is pressed down. Obviously it should be the same size as inactive_bg_
  
- **inactive_bg :** pygame.Surface - _Image to be shown when the button isn't pressed down._
+### inactive_bg 
+pygame.Surface - _Image to be shown when the button isn't pressed down._
 
- **x_pos :** int - _pixel position of the left of the button. Uses the same system as pygame._
+### x_pos
+int - _pixel position of the left of the button. Uses the same system as pygame._
 
- **y_pos :** int - _pixel position of the top of the button. Uses the same system as pygame._
+### y_pos 
+int - _pixel position of the top of the button. Uses the same system as pygame._
 ***
 ## Properties
 **All given arguments except for `text_anchor_x` and `text_anchor_y`**
 
-**is_active :** boolean - _wheather the button is pressed down_
+### is_active 
+boolean - _whether the button is pressed down_
 
-**text_offset_x :** int - _pixel offset from the left of the button for where the text begins_
+### text_offset_x 
+int - _pixel offset from the left of the button for where the text begins_
 
-**text_offset_y :** int - _pixel offset from the top of the button for where the text height ends_
+### text_offset_y
+int - _pixel offset from the top of the button for where the text height ends_
 
 ***
 ## Functions
