@@ -1,5 +1,6 @@
 # Anchor options
 All of the following are constants, precced all of them with Anchor, e.g Anchor.CENTER, Anchor.LEFT
+They are used for the anchor_x and anchor_y arguments when creating a button
 ### CENTER
 
 Can be used for either the x or y anchor, puts the center of the text to the middle of the axis
