@@ -3,7 +3,7 @@
 >Base button class not called on its own but can be used as a base for any custom button classes you wish to make.All button classes have the following functions and properties
 
 ## init args
-###text
+### text
 pygame.Surface - _The rendered text the button will display_ 
  
 ### text_anchor_x
