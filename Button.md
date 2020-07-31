@@ -2,6 +2,7 @@
 ## _class_ Button(text, text_anchor_x, text_anchor_y, active_bg, inactive_bg, x_pos, y_pos)
 >Base button class not called on its own but can be used as a base for any custom button classes you wish to make.All button classes have the following functions and properties
 
+### init args
  **text :**  pygame.Surface - _The rendered text the button will display_ 
  
  **text_anchor_x :** int - _Use one of the Anchor constants, the part of the button the text is displayed from in the x axis_
