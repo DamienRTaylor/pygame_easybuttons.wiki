@@ -18,6 +18,13 @@
  **y_pos :** int - _pixel position of the top of the button. Uses the same system as pygame._
 ***
 ## Properties
+**All given arguments except for `text_anchor_x` and `text_anchor_y`**
+
+**is_active :** boolean - _wheather the button is pressed down_
+
+**text_offset_x :** int - _pixel offset from the left of the button for where the text begins_
+
+**text_offset_y :** int - _pixel offset from the top of the button for where the text height ends_
 
 ***
 ## Functions
@@ -25,6 +32,8 @@
 > blits the button to the given surface, the top left will be (x_pos,y_pos)
 
 **surface :** pygame.Surface - _The surface to display the button on_
+
+
 
 ### isPosOverButton(pos) _-> boolean_
 > checks a given pos (x,y) to see if it is within the button, returns `True` if so, else `False`. 
@@ -39,7 +48,7 @@
 **new_y_pos :** int or None - _If given the new top position of the button_
 
 ### setOffsetFromAnchorMode(axis, anchor_type) _-> int_
->returns the text_offset of the given axis to create the given anchor_tyoe
+>returns the text_offset of the given axis based the given anchor_type
 
 **axis :** - str - _Either 'x' or 'y' to represent the given axis_
 
