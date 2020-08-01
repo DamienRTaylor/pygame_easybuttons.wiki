@@ -27,4 +27,4 @@ Base button class
 
 ### [Functions](https://github.com/DamienRTaylor/pygame_easybuttons/wiki/Button#functions)
 
-#Under Construction
+# Under Construction
