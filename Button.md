@@ -57,7 +57,7 @@ int - _pixel offset from the top of the button for where the text height ends_
 
 **new_y_pos :** int or None - _If given the new top position of the button_
 
-### setOffsetFromAnchorMode(axis, anchor_type) _-> int_
+### calcOffsetFromAnchorMode(axis, anchor_type) _-> int_
 >returns the text_offset of the given axis based the given anchor_type
 
 **axis :** - str - _Either 'x' or 'y' to represent the given axis_
